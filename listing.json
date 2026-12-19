@@ -1,0 +1,19 @@
+{
+  "name": "dsh-contract-lens",
+  "displayName": { "en": "Contract Lens", "zh": "合同透镜" },
+  "tagline": {
+    "en": "Read a contract from your side — verbatim quotes, missing protections, 5 questions.",
+    "zh": "站在你的立场读合同：逐字引用风险原文、列缺失条款、给出 5 个必问问题"
+  },
+  "description": {
+    "en": "Stand in the shoes of a tenant, employee, freelancer, buyer or founder and read a contract: clauses split by numbering, risk table with severity 高/中/低 and verbatim quotes (dropped unless they match the original exactly), missing protection clauses, a 5-sentence summary, 5 questions for the other side, a modification request template, and optional two-version comparison. Redacts 18-digit IDs, phone numbers and emails. First line is always 'Not legal advice / 非法律意见'. Offline heuristics, no model, no network, no files stored.",
+    "zh": "按条切分合同，站在租客 / 劳动者 / 自由职业者 / 买方 / 创始股东视角输出：5 句摘要、风险表（高/中/低，逐字引用原文且去空白后必须精确匹配否则丢弃）、缺失保护条款、5 个问题、修改请求模板，并支持两版对比。自动脱敏 18 位身份证、手机号、邮箱；首行固定「Not legal advice / 非法律意见」；纯离线规则，不联网不存文件。"
+  },
+  "tags": ["dsh", "contract", "legal", "review", "clause", "freelancer", "tenant"],
+  "tools": ["contract_lens", "contract_compare"],
+  "commands": ["contract"],
+  "install": "dsh plugin --profile web add dsh-contract-lens",
+  "compat": { "dsh": ">=0.2.2-rc.5 <0.3.0", "node": ">=20", "l5": true },
+  "license": "MIT",
+  "price": 0
+}
