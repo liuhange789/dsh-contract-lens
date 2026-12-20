@@ -1,8 +1,8 @@
 {
   "name": "dsh-contract-lens",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "description": "Read a contract from your side (tenant, employee, freelancer, buyer, founder): risky clauses quoted verbatim, missing protections, 5 questions and a modification request template. Offline rules, redacts personal data. No config, no API key.",
-  "keywords": ["dsh", "dsh-plugin", "contract", "legal", "review", "clause", "freelancer", "tenant"],
+  "keywords": ["dsh", "dsh-plugin", "contract", "legal", "review", "clause", "freelancer", "tenant","合同审查","法律风险","条款"],
   "author": "liuhange",
   "license": "MIT",
   "type": "module",
